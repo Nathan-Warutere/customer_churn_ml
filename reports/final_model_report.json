@@ -1,0 +1,51 @@
+{
+  "best_params": {
+    "model__learning_rate": 0.05,
+    "model__max_depth": 2,
+    "model__n_estimators": 200
+  },
+  "cv_roc_auc": 0.8498,
+  "held_out_test_roc_auc": 0.8455,
+  "top_features_by_permutation_importance": [
+    {
+      "feature": "tenure",
+      "importance": 0.06089
+    },
+    {
+      "feature": "Contract",
+      "importance": 0.04878
+    },
+    {
+      "feature": "InternetService",
+      "importance": 0.01253
+    },
+    {
+      "feature": "OnlineSecurity",
+      "importance": 0.00481
+    },
+    {
+      "feature": "TechSupport",
+      "importance": 0.00415
+    },
+    {
+      "feature": "MonthlyCharges",
+      "importance": 0.00405
+    },
+    {
+      "feature": "TotalCharges",
+      "importance": 0.00395
+    },
+    {
+      "feature": "PaymentMethod",
+      "importance": 0.00311
+    },
+    {
+      "feature": "PaperlessBilling",
+      "importance": 0.00279
+    },
+    {
+      "feature": "MultipleLines",
+      "importance": 0.00242
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "results": {
+    "logistic_regression": {
+      "mean_roc_auc": 0.8451,
+      "std_roc_auc": 0.0134
+    },
+    "random_forest": {
+      "mean_roc_auc": 0.8208,
+      "std_roc_auc": 0.0121
+    },
+    "gradient_boosting": {
+      "mean_roc_auc": 0.847,
+      "std_roc_auc": 0.0107
+    }
+  },
+  "best_model": "gradient_boosting"
+}
